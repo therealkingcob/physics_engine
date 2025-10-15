@@ -13,8 +13,11 @@ class Ball:
     def update(self):
         self.x_vel = self.x_vel+self.x_accel
         self.y_vel = self.y_vel+self.y_accel
-        self.x_pos = self.x_pos + self.x_vel
-        self.y_pos = self.y_pos + self.y_vel
+        #self.x_pos = self.x_pos + self.x_vel
+        #self.y_pos = self.y_pos + self.y_vel
+
+        self.x_pos = self.x_pos + (self.x_vel * 1) + ((1/2)*self.x_accel)
+        self.y_pos = self.y_pos + (self.y_vel * 1) + ((1/2)*self.y_accel)
 
 
     def wall(self, wall):
